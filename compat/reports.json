@@ -1,6 +1,22 @@
 {
-  "total": 4,
+  "total": 5,
   "tvs": {
+    "OLED48C2AUA 9.2.1": {
+      "last": "2026-11-24",
+      "model": "OLED48C2AUA",
+      "reports": 1,
+      "verified": true,
+      "version": "0.5.1",
+      "webos": "9.2.1",
+      "yes": {
+        "boot": 1,
+        "orb": 1,
+        "starts": 1,
+        "textbox": 1,
+        "words": 1,
+        "youtube": 1
+      }
+    },
     "OLED55BX6LB 5.4.3": {
       "last": "2026-11-09",
       "model": "OLED55BX6LB",
